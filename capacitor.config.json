@@ -1,0 +1,6 @@
+{
+  "appId": "com.mychat.darktheme",
+  "appName": "Dark Chat",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
